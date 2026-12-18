@@ -23,3 +23,8 @@ Pour chaque partie il faut decider de si je construis la solution moi meme ou si
 La ou React est une librairie design pour l'interface Utilisateur, Next.JS est un framework.
 Next.JS contient donc les outils et la configuration requise pour React et apporte de nouvelle structure/feature et optimisation pour nos applications.
 
+Le DOM est un object representant les elements HTML, il agit comme un pont entre le code et l'interface utilisateuret a forme une structure ressemblant a un arbre avec des relations parents->enfants
+
+On peut utiliser des DOM methods et du Javascript pour ecouter des events utilisateur et manipuler le DOM en selectionnant, ajoutant et en mettant a jour/supprimant certains elements specifiques de l'interface utilisateur, la manipulation du DOM permet de target des elements ainsi que de changer le style et le contenu.
+
+
